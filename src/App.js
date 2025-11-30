@@ -21,15 +21,15 @@ function App() {
   ];
 
   const certs = [
-    { title: "Deepfake Research Paper", img: "/IRJMETS61100023936-1_page-0001.jpg" },
-    { title: "HireReady AI Publication", img: "/Mrinal_page-0001.jpg" },
-    { title: "Python with DS - NPTEL", img: "/Python for Data Science_page-0001.jpg" },
-    { title: "Deloitte Data Analyst Simulation", img:"/deloitte data analysis_page-0001.jpg"},
-    { title: "PowerBI + Tableau + SQL", img: "/udemy certificate powerbi tableau sql_page-0001.jpg" },
-    { title: "Python Training Program", img: "/Screenshot 2025-11-29 143832.png" },
-    { title: "Deloitte Cyber Job Simulation", img:"/deloitte_page-0001.jpg"},
-    { title: "EYGDS- Mern stack Internship Certification", img:"/Mrinal Narendra More_Certificate_page-0001.jpg"},
-    { title: "Data Science and Machine Learning Platform", img:"/ds and ml_page-0001.jpg"}
+    { title: "Deepfake Research Paper", img: "/IRJMETS61100023936-1_page-0001.jpg", alt:"certificate"},
+    { title: "HireReady AI Publication", img: "/Mrinal_page-0001.jpg", alt:"certificate" },
+    { title: "Python with DS - NPTEL", img: "/Python for Data Science_page-0001.jpg", alt:"certificate" },
+    { title: "Deloitte Data Analyst Simulation", img:"/deloitte data analysis_page-0001.jpg", alt:"certificate"},
+    { title: "PowerBI + Tableau + SQL", img: "/udemy certificate powerbi tableau sql_page-0001.jpg" , alt:"certificate"},
+    { title: "Python Training Program", img: "/Screenshot 2025-11-29 143832.png" , alt:"certificate"},
+    { title: "Deloitte Cyber Job Simulation", img:"/deloitte_page-0001.jpg", alt:"certificate"},
+    { title: "EYGDS- Mern stack Internship Certification", img:"/Mrinal Narendra More_Certificate_page-0001.jpg", alt:"certificate"},
+    { title: "Data Science and Machine Learning Platform", img:"/ds and ml_page-0001.jpg", alt:"certificate"}
   ];
 
   return (
@@ -176,13 +176,19 @@ function App() {
           <h2 className="text-3xl font-semibold text-[#74264C] mb-8">Experience</h2>
           <div className="space-y-6">
             <div className="bg-white p-6 rounded-xl shadow-sm border border-[#FFD8E1]">
-              <p className="font-semibold text-lg text-[#A73766]">Web Developer Intern — EY GDS</p>
-              <p className="text-base mt-3">Built MERN features, UI improvements and worked on product refinement.</p>
+              <p className="font-semibold text-lg text-[#A73766]">Full Stack Intern — Aneero Pvt Ltd (Current)</p>
+              <p className="text-base mt-3">Working on AI integrations, Supabase and Next.js development.</p>
             </div>
 
             <div className="bg-white p-6 rounded-xl shadow-sm border border-[#FFD8E1]">
-              <p className="font-semibold text-lg text-[#A73766]">Full Stack Intern — Aneero Pvt Ltd</p>
-              <p className="text-base mt-3">Working on AI integrations, Supabase and Next.js development.</p>
+              <p className="font-semibold text-lg text-[#A73766]">Web Developer Intern — EY GDS (2025) </p>
+              <p className="text-base mt-3">Built MERN features, UI improvements and worked on product refinement.</p>
+            </div>
+
+            
+            <div className="bg-white p-6 rounded-xl shadow-sm border border-[#FFD8E1]">
+              <p className="font-semibold text-lg text-[#A73766]">Python Training program — Bharat Soft Solutions (2022) </p>
+              <p className="text-base mt-3">Got hands on experience in implementing complex python functions.</p>
             </div>
           </div>
         </section>
@@ -190,12 +196,8 @@ function App() {
         {/* Contact */}
         <section id="contact" className="text-center">
           <h2 className="text-3xl font-semibold text-[#74264C] mb-6">Get in Touch</h2>
-          <a
-            href="mailto:moremrinal@gmail.com"
-            className="px-8 py-3 bg-[#A73766] text-white text-base rounded-full shadow hover:bg-[#8F2E56] transition"
-          >
-            Email Me
-          </a>
+          <h2 className="text-2xl text-[#74264C] mb-6">moremrinal@gmail.com</h2>
+          
         </section>
 
       </main>
